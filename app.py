@@ -6,3 +6,13 @@ config = dotenv_values(f'.env.{env_file}')
 
 print(f"Running in: {config['APP_ENV']}")
 print(f"Message: {config['MESSAGE']}")
+
+def greet():
+    print(f"Running in: {config['APP_ENV']}")
+    print(f"Message: {config['MESSAGE']}")
+
+def add(a, b):
+    return a + b
+
+greet()
+print(f"2 + 2 = {add(2, 2)}")
