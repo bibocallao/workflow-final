@@ -16,3 +16,8 @@ def add(a, b):
 
 greet()
 print(f"2 + 2 = {add(2, 2)}")
+
+def multiply(a, b):
+    return a * b
+
+print(f"3 x 3 = {multiply(3, 3)}")
