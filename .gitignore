@@ -1,0 +1,13 @@
+#environment files
+.env
+.env.development
+.env.staging
+.env.production
+.env*.local
+
+#python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
